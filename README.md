@@ -572,6 +572,7 @@ You can search for more medical datasets not included in this project on these w
 - [CodaLab](https://codalab.lisn.upsaclay.fr/): An open-source web-based platform that enables researchers, developers, and data scientists to collaborate, with the goal of advancing research fields where machine learning and advanced computation is used.
 - [Tianchi (Chinese)](https://tianchi.aliyun.com/dataset): Tianchi is a developer competition platform under Alibaba Cloud.
 - [OpenDataLab (Chinese)](https://opendatalab.com/): China Big Model Corpus Data Alliance open source data service designated platform, provides high-quality open data sets for large models.
+- [ClinicalTrials.gov Biotech Studies MCP](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) - Free zero-key MCP server for searching ClinicalTrials.gov study protocols, enrollment criteria, and trial outcomes ([hosted](https://mcpstamp.com/free-servers/clinicaltrials-gov-biotech-studies-mcp/)).
 
 ## Evaluation Benchmark
 Noted: Many of the datasets collected in this project are benchmarks on the data platform. This section collects comprehensive benchmarks specifically used to evaluate model performance.
