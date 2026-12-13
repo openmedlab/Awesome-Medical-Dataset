@@ -572,6 +572,7 @@ You can search for more medical datasets not included in this project on these w
 - [CodaLab](https://codalab.lisn.upsaclay.fr/): An open-source web-based platform that enables researchers, developers, and data scientists to collaborate, with the goal of advancing research fields where machine learning and advanced computation is used.
 - [Tianchi (Chinese)](https://tianchi.aliyun.com/dataset): Tianchi is a developer competition platform under Alibaba Cloud.
 - [OpenDataLab (Chinese)](https://opendatalab.com/): China Big Model Corpus Data Alliance open source data service designated platform, provides high-quality open data sets for large models.
+- [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning): Open CC-BY-4.0 clinical guideline reasoning modules and WHO ATC drug-drug interaction RDF dataset (`7,536` WHO ATC codes, `34,658` triples, quantitative OTC decompositions, and PHPT/NHPT rules) indexed at [ypipe.com/reasoning](https://ypipe.com/reasoning/).
 
 ## Evaluation Benchmark
 Noted: Many of the datasets collected in this project are benchmarks on the data platform. This section collects comprehensive benchmarks specifically used to evaluate model performance.
