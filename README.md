@@ -33,7 +33,7 @@ If you want to introduce or know more dataset, you are welcome to submit an issu
   - [Retina (52)](#retina)
   - [Skin (14)](#skin)
   - [Microscopic imaging (38)](#microscopic-imaging)
-- [Imaging and Text (34)](#Image-text-dataset)
+- [Imaging and Text (35)](#Image-text-dataset)
 - [Text (18)](#Text-dataset)
 
 ### Imaging
@@ -490,6 +490,7 @@ If you want to introduce or know more dataset, you are welcome to submit an issu
 | [PathVQA](./resources/PathVQA.md)                               | VQA, 32799 Cases QA Pair                                                                                                             | [Grand Challenge](https://pathvqachallenge.grand-challenge.org/)                                                                                                                                | 2020-03      |
 | [MedICaT](./resources/MedICaT.md)                               | VQA, 217060 Cases QA Pair                                                                                                            | [Github](https://github.com/allenai/medicat)                                                                                                                                                    | 2020-12      |
 | [SLAKE](./resources/SLAKE.md)                                   | VQA, 14028  Cases QA Pair                                                                                                            | [Project Homepage](https://www.med-vqa.com/slake/)                                                                                                                                              | 2021-02      |
+| [Kvasir-VQA](./resources/Kvasir-VQA.md) | VQA, 6500 Endoscopy Images with Clinician-Verified QA Pairs | [Project Homepage](https://datasets.simula.no/kvasir-vqa/) | 2024 |
 | [Montgomery County CXR Set](./resources/MontgomeryCounty.md)    | 2D X-Ray, 138 Cases, 2 Categories of CXR Image Abnormality Diagnosis                                                                 | [Project Homepage](https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html#tuberculosis-image-data-sets)                                                                                        | 2021-06      |
 | [MMMU Health&Medicine](./resources/MMMU_Health&Medicine.md)     | VQA, 1752 Cases QA Pair                                                                                                              | [Mendeley](https://data.mendeley.com/datasets/pc4mb3h8hz/1)                                                                                                                                     | 2022-07      |
 | [FACE](./resources/FACE.md)                                     | Emotion Recognition, Emotional Computing Refined Large-scale Electroencephalogram (EEG)                                              | [Synapse](https://www.synapse.org/Synapse:syn50614194/wiki/620378)                                                                                                                              | 2023         |
